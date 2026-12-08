@@ -150,7 +150,7 @@ Smaller gaps, all from crawl errors:
 ## What still works
 
 - **Client-side filtering on 31 pages** — Glossary, References, Training, Forms & Tools, Learning Library, News, Manuals, Services, Staff and the Safety Store all filter their own content as you type, with no server needed. This meaningfully offsets the loss of global search.
-- **External systems**, all unaffected: SU-17 incident reporting, ChemTracker, WasteTag, Qualtrics, Smartsheet, Google Forms, Zingtree decision trees, Stanford campus maps
+- **External systems**, all unaffected: SU-17 incident reporting, Chemical Safety (formerly ChemTracker), WasteTag, Qualtrics, Smartsheet, Google Forms, Zingtree decision trees, Stanford campus maps
 - **All PDFs, images and documents** — 323 MB of local files
 - **Google Tag Manager** — retained, so archive traffic appears in analytics
 - **`wp-json/`** — retained
